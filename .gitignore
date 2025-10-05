@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained models and scalers
+*.pkl
+
+# Generated data
+*.csv
+*.json
+
+# OS-specific files
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
